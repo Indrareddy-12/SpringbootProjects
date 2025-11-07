@@ -1,0 +1,24 @@
+server:
+  port: 8085
+
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@localhost:1521:xe
+    username: springboot
+    password: system
+    driver-class-name: oracle.jdbc.OracleDriver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  servlet:
+    multipart:
+      enabled: true         # Enable multipart support
+      max-file-size: 10MB   # Max size for a single uploaded file
+      max-request-size: 20MB
+
+# ✅ This must be outside "spring:"
+file:
+  upload-dir: "uploads/"

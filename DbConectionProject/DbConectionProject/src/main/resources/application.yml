@@ -1,0 +1,18 @@
+server:
+  port: 8989
+
+spring :
+  datasource:
+    primary:
+      jdbc-url: jdbc:oracle:thin:@localhost:1521:xe
+      username: springboot
+      password: system
+      driver-class-name: oracle.jdbc.OracleDriver
+
+    secondary:
+      jdbc-url: jdbc:mysql://localhost:3306/indra
+      username: indra
+      password: root
+      driver-class-name:  com.mysql.cj.jdbc.Driver
+
+
